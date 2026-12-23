@@ -1,6 +1,6 @@
 <h1 align="center">
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=5000&pause=1000&color=F7F7F7&center=true&multiline=true&width=435&lines=Hey+%2C%F0%9F%91%8B+I'm+Isma%C3%ABl" alt="Typing SVG" /></a>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=5000&pause=1000&color=F7F7F7&center=true&multiline=true&width=435&lines=Hey+%2C%F0%9F%91%8B+I'm+itz-Isma" alt="Typing SVG" /></a>
 </h1>
   <p align="center">
   <a href="https://git.io/typing-svg">
@@ -39,4 +39,4 @@
 </div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Ismoucheicon=0&color=0)](https://visitcount.itsvg.in)
+![Visites du profil](https://komarev.com/ghpvc/?username=itz-Isma&style=for-the-badge&color=blue)
